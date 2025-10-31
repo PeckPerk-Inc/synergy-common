@@ -17,7 +17,7 @@ package casbin
 import (
 	"log"
 
-	"github.com/iot-synergy/synergy-common/config"
+	"github.com/PeckPerk-Inc/synergy-common/config"
 
 	"github.com/casbin/casbin/v2"
 	"github.com/casbin/casbin/v2/model"

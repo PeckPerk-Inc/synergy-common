@@ -28,8 +28,8 @@ import (
 	"golang.org/x/text/language"
 	"google.golang.org/grpc/status"
 
-	"github.com/iot-synergy/synergy-common/utils/errcode"
-	"github.com/iot-synergy/synergy-common/utils/parse"
+	"github.com/PeckPerk-Inc/synergy-common/utils/errcode"
+	"github.com/PeckPerk-Inc/synergy-common/utils/parse"
 )
 
 //go:embed locale/*.json

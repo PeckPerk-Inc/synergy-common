@@ -8,7 +8,7 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 
-	_ "github.com/iot-synergy/synergy-common/plugins/registry/consul"
+	_ "github.com/PeckPerk-Inc/synergy-common/plugins/registry/consul"
 )
 
 func TestClient(t *testing.T) {

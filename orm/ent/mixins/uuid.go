@@ -24,7 +24,7 @@ import (
 	"entgo.io/ent/schema/mixin"
 	"github.com/gofrs/uuid/v5"
 
-	uuid2 "github.com/iot-synergy/synergy-common/utils/uuidx"
+	uuid2 "github.com/PeckPerk-Inc/synergy-common/utils/uuidx"
 )
 
 // UUIDMixin is the mixin with uuid v7 field which is used for universal unique.

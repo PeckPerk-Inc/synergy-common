@@ -1,4 +1,4 @@
-module github.com/iot-synergy/synergy-common
+module github.com/PeckPerk-Inc/synergy-common
 
 go 1.21.0
 

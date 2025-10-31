@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/iot-synergy/synergy-common/config"
+	"github.com/PeckPerk-Inc/synergy-common/config"
 	"github.com/mojocn/base64Captcha"
 	"github.com/redis/go-redis/v9"
 	"github.com/zeromicro/go-zero/core/logx"

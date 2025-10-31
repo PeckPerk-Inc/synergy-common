@@ -18,7 +18,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/iot-synergy/synergy-common/config"
+	"github.com/PeckPerk-Inc/synergy-common/config"
 
 	"github.com/hibiken/asynq"
 	"github.com/zeromicro/go-zero/core/logx"
